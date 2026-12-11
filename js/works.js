@@ -101,7 +101,7 @@ var WORKS = [
       "The point was to keep a small product honest: nothing stored that can be derived, and the rule that keeps one account out of another's data pinned by tests proven to fail with the rule removed.",
     cover: "img/works/project-habit-shaper",
     coverSize: "2608x1944",
-    live: "https://habit.samz.my.id/",
+    live: null,
     repo: null,
   },
 ];
